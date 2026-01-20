@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fleur de Peau Tattoo - Atelier de Tatouage à Courbevoie</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1a1a1a;
+            --secondary-color: #8b0000;
+            --accent-color: #d4af37;
+            --light-color: #f8f5f2;
+            --text-color: #333;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-color);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(26, 26, 26, 0.95);
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--accent-color);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--accent-color);
+            bottom: -5px;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/pexels-darina-belonogova-8978649-scaled.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            margin-left: 10px;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-color);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* About */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-img {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-img img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .about-img:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        /* Artists */
+        .artists-section {
+            background-color: #f0f0f0;
+        }
+
+        .artists-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .artist-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .artist-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .artist-img {
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .artist-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .artist-card:hover .artist-img img {
+            transform: scale(1.1);
+        }
+
+        .artist-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .artist-info h3 {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        /* Portfolio */
+        .portfolio {
+            background-color: white;
+        }
+
+        .portfolio-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: none;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            border-radius: 30px;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .portfolio-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(139, 0, 0, 0.85);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: var(--transition);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: #f0f0f0;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+
+        .stars {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .client-name {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* Services & Info */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .info-box {
+            background-color: white;
+            border-radius: 10px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+        }
+
+        .info-box h3 {
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        /* Contact */
+        .contact {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .contact .section-title h2 {
+            color: white;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+        }
+
+        .contact-details {
+            margin-bottom: 30px;
+        }
+
+        .contact-details p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-details i {
+            margin-right: 15px;
+            color: var(--accent-color);
+            width: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        .whatsapp-form {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .whatsapp-form h4 {
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+        }
+
+        .whatsapp-form input,
+        .whatsapp-form textarea,
+        .whatsapp-form select {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .whatsapp-form input::placeholder,
+        .whatsapp-form textarea::placeholder,
+        .whatsapp-form select {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .whatsapp-form textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            width: 100%;
+            text-align: center;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #1da851;
+        }
+
+        .whatsapp-btn i {
+            margin-right: 10px;
+        }
+
+        .hours-table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        .hours-table tr {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hours-table td {
+            padding: 10px 0;
+        }
+
+        .hours-table td:first-child {
+            font-weight: 500;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f0f0f;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-color);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--primary-color);
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 50px;
+                transition: var(--transition);
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .btn {
+                display: block;
+                margin-bottom: 10px;
+                width: 100%;
+            }
+            
+            .btn-whatsapp {
+                margin-left: 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+        }
+        
+        /* Gallery Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+        }
+        
+        .modal-content img {
+            width: 100%;
+            height: auto;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            z-index: 2001;
+        }
+        
+        .modal-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            transform: translateY(-50%);
+        }
+        
+        .modal-nav button {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+        
+        .modal-nav button:hover {
+            opacity: 1;
+        }
+        
+        /* Tattoo Styles Grid */
+        .styles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .style-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: var(--transition);
+        }
+        
+        .style-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .style-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .style-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .style-info {
+            padding: 20px;
+        }
+        
+        .style-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Fleur de <span>Peau</span></a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">Qui sommes-nous</a></li>
+                    <li><a href="#styles">Styles</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#testimonials">Témoignages</a></li>
+                    <li><a href="#info">Infos pratiques</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Fleur de Peau Tattoo</h1>
+            <p>Atelier de tatouage artistique à Courbevoie. Carla et Natali, deux artistes brésiliennes, créent avec vous des tatouages uniques qui racontent votre histoire.</p>
+            <a href="#contact" class="btn">Prendre rendez-vous</a>
+            <a href="https://wa.me/33763705188?text=Bonjour%20Fleur%20de%20Peau%20Tattoo,%20je%20souhaiterais%20prendre%20rendez-vous%20pour%20un%20tatouage" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Qui sommes-nous</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/pexels-darina-belonogova-8978649-scaled.jpg" alt="Atelier Fleur de Peau Tattoo">
+                </div>
+                <div class="about-text">
+                    <h3>Fleur de Peau Tattoo</h3>
+                    <p>Fleur de Peau Tattoo, c'est Carla et Natali : deux artistes brésiliennes qui se sont rencontrées en France et ont allié leur expertise pour créer un atelier de tatouage.</p>
+                    <p>C'est un espace créatif et artistique où le tatouage devient une forme d'art et d'auto-expression. Nous considérons chaque ligne, chaque ombrage, chaque couleur comme une partie de votre histoire que nous vous aidons à raconter.</p>
+                    <p>Notre approche est collaborative : nous écoutons vos idées, vos envies, et créons avec vous un design unique qui vous ressemble. Installées au Centre Commercial Charras à Courbevoie, nous vous accueillons dans un cadre professionnel et chaleureux.</p>
+                    <a href="#portfolio" class="btn">Découvrir nos réalisations</a>
+                </div>
+            </div>
+            
+            <div class="artists-grid" style="margin-top: 80px;">
+                <div class="artist-card">
+                    <div class="artist-img">
+                        <img src="https://images.unsplash.com/photo-1560253020-9b5c56b8d1c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="Carla - Artiste tatoueuse">
+                    </div>
+                    <div class="artist-info">
+                        <h3>Carla</h3>
+                        <p>Artiste tatoueuse spécialisée dans les motifs floraux et le fine line. Son approche délicate et précise donne vie à des créations élégantes et harmonieuses.</p>
+                    </div>
+                </div>
+                
+                <div class="artist-card">
+                    <div class="artist-img">
+                        <img src="https://images.unsplash.com/photo-1544207240-17b6c15492d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Natali - Artiste tatoueuse">
+                    </div>
+                    <div class="artist-info">
+                        <h3>Natali</h3>
+                        <p>Artiste tatoueuse passionnée par le réalisme et le blackwork. Son expertise technique lui permet de créer des pièces complexes et saisissantes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Styles Section -->
+    <section class="portfolio" id="styles">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos styles de tatouage</h2>
+            </div>
+            
+            <div class="styles-grid">
+                <div class="style-card">
+                    <div class="style-img">
+                        <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7537-standard.jpg" alt="Tatouage floral en couleurs">
+                    </div>
+                    <div class="style-info">
+                        <h3>Floraux en couleurs</h3>
+                        <p>Motifs floraux vibrants et détaillés avec une palette de couleurs riches et harmonieuses.</p>
+                    </div>
+                </div>
+                
+                <div class="style-card">
+                    <div class="style-img">
+                        <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7632-standard.jpg" alt="Tatouage fine line">
+                    </div>
+                    <div class="style-info">
+                        <h3>Fine Line</h3>
+                        <p>Travail de précision avec des lignes fines et élégantes pour des designs subtils et raffinés.</p>
+                    </div>
+                </div>
+                
+                <div class="style-card">
+                    <div class="style-img">
+                        <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_6789-2-standard-eakgpd.jpg" alt="Tatouage lettering">
+                    </div>
+                    <div class="style-info">
+                        <h3>Lettering</h3>
+                        <p>Calligraphie et typographies personnalisées pour des messages intimes et significatifs.</p>
+                    </div>
+                </div>
+                
+                <div class="style-card">
+                    <div class="style-img">
+                        <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7625-standard.jpg" alt="Tatouage en couleurs">
+                    </div>
+                    <div class="style-info">
+                        <h3>Couleurs vibrantes</h3>
+                        <p>Palettes colorées audacieuses pour des tatouages qui attirent le regard et expriment la personnalité.</p>
+                    </div>
+                </div>
+                
+                <div class="style-card">
+                    <div class="style-img">
+                        <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7653-standard.jpg" alt="Tatouage réalisme blackwork">
+                    </div>
+                    <div class="style-info">
+                        <h3>Réalisme & Blackwork</h3>
+                        <p>Représentations réalistes et travail en noir profond pour des pièces graphiques et impactantes.</p>
+                    </div>
+                </div>
+                
+                <div class="style-card">
+                    <div class="style-img">
+                        <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7627-standard.jpg" alt="Tatouage ornamental floral noir">
+                    </div>
+                    <div class="style-info">
+                        <h3>Ornemental & Floraux en noir</h3>
+                        <p>Motifs complexes et floraux travaillés en noir pour un rendu élégant et intemporel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Portfolio</h2>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="floral">Floraux</button>
+                <button class="filter-btn" data-filter="fineline">Fine Line</button>
+                <button class="filter-btn" data-filter="lettering">Lettering</button>
+                <button class="filter-btn" data-filter="couleurs">Couleurs</button>
+                <button class="filter-btn" data-filter="realisme">Réalisme</button>
+                <button class="filter-btn" data-filter="ornamental">Ornemental</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Floraux en couleurs -->
+                <div class="portfolio-item" data-category="floral">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7537-standard.jpg" alt="Tatouage floral en couleurs">
+                    <div class="portfolio-overlay">
+                        <h3>Floral en couleurs</h3>
+                        <p>Motif floral vibrant et détaillé</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="floral">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_3455-standard.jpg" alt="Tatouage floral détaillé">
+                    <div class="portfolio-overlay">
+                        <h3>Floral détaillé</h3>
+                        <p>Composition florale complexe</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="floral">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/ee97f69b-88b2-460b-90af-20937fb757e6-standard.jpg" alt="Tatouage fleur colorée">
+                    <div class="portfolio-overlay">
+                        <h3>Fleur colorée</h3>
+                        <p>Détail floral vibrant</p>
+                    </div>
+                </div>
+                
+                <!-- Fine Line -->
+                <div class="portfolio-item" data-category="fineline">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7632-standard.jpg" alt="Tatouage fine line">
+                    <div class="portfolio-overlay">
+                        <h3>Fine Line</h3>
+                        <p>Travail de précision</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="fineline">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7630-standard.jpg" alt="Tatouage fine line détaillé">
+                    <div class="portfolio-overlay">
+                        <h3>Fine Line détaillé</h3>
+                        <p>Lignes fines et élégantes</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="fineline">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/77b345c1-1421-4b05-a082-41a9a9c8b019-standard.jpg" alt="Tatouage fine line motif">
+                    <div class="portfolio-overlay">
+                        <h3>Motif Fine Line</h3>
+                        <p>Design subtil et raffiné</p>
+                    </div>
+                </div>
+                
+                <!-- Lettering -->
+                <div class="portfolio-item" data-category="lettering">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_6789-2-standard-eakgpd.jpg" alt="Tatouage lettering">
+                    <div class="portfolio-overlay">
+                        <h3>Lettering</h3>
+                        <p>Calligraphie personnalisée</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="lettering">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7741-standard-gixj5a.jpg" alt="Tatouage typographie">
+                    <div class="portfolio-overlay">
+                        <h3>Typographie</h3>
+                        <p>Message personnel</p>
+                    </div>
+                </div>
+                
+                <!-- Couleurs -->
+                <div class="portfolio-item" data-category="couleurs">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7625-standard.jpg" alt="Tatouage en couleurs">
+                    <div class="portfolio-overlay">
+                        <h3>Couleurs vibrantes</h3>
+                        <p>Palette colorée audacieuse</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="couleurs">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_4358-standard-igsr5g.jpg" alt="Tatouage coloré détaillé">
+                    <div class="portfolio-overlay">
+                        <h3>Détail coloré</h3>
+                        <p>Travail de couleurs précis</p>
+                    </div>
+                </div>
+                
+                <!-- Réalisme & Blackwork -->
+                <div class="portfolio-item" data-category="realisme">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7653-standard.jpg" alt="Tatouage réalisme blackwork">
+                    <div class="portfolio-overlay">
+                        <h3>Réalisme Blackwork</h3>
+                        <p>Travail en noir profond</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="realisme">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_4366-standard-49gqax.jpg" alt="Tatouage réaliste">
+                    <div class="portfolio-overlay">
+                        <h3>Réalisme</h3>
+                        <p>Représentation réaliste</p>
+                    </div>
+                </div>
+                
+                <!-- Ornemental & Floraux en noir -->
+                <div class="portfolio-item" data-category="ornamental">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7627-standard.jpg" alt="Tatouage ornamental">
+                    <div class="portfolio-overlay">
+                        <h3>Ornemental</h3>
+                        <p>Motif complexe en noir</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ornamental">
+                    <img src="https://fleurdepeautattoo.fr/wp-content/uploads/2024/10/img_7628-standard.jpg" alt="Tatouage floral en noir">
+                    <div class="portfolio-overlay">
+                        <h3>Floral en noir</h3>
+                        <p>Motif floral élégant</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Témoignages clients</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Superbe expérience pour mon premier tatouage. Natali et Carla sont d'une gentillesse incroyable, à l'écoute et très bonnes conseillères. Ravi du résultat, je recommande vivement."</p>
+                    <p class="client-name">Manuel</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Superbe rencontre, Natalie et Carla sont très à l'écoute. Je suis venue avec une idée, et on a élaboré le tatouage à 3. Tout m'a plu, l'accueil, la gentillesse, le résultat. Je recommande vivement, j'y retournerai."</p>
+                    <p class="client-name">Céline</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Je suis très heureuse de mon tatouage. Il est super. Natali et Carla sont d'une gentillesse, très souriantes et très pro. Elles sont à l'écoute et font du très beau travail. Merci à vous deux. Je recommande."</p>
+                    <p class="client-name">Isabelle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="portfolio" id="info">
+        <div class="container">
+            <div class="section-title">
+                <h2>Infos pratiques</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="info-box">
+                    <h3><i class="fas fa-info-circle"></i> Comment préparer votre projet</h3>
+                    <p>Afin de répondre au mieux à vos questions et à vos demandes de devis, voici quelques informations à nous transmettre :</p>
+                    <ul style="margin-top: 15px; padding-left: 20px;">
+                        <li>Des photos de référence du tatouage que vous souhaitez</li>
+                        <li>L'emplacement du tatouage sur votre corps</li>
+                        <li>La taille approximative en centimètres</li>
+                    </ul>
+                </div>
+                
+                <div class="info-box">
+                    <h3><i class="fas fa-euro-sign"></i> Acompte & Réservation</h3>
+                    <p>Pour commencer la création du design et pour toute réservation, un acompte de 30% de la valeur totale du tatouage sera demandé. Ce montant est déduit du prix final du tatouage.</p>
+                    <p style="margin-top: 15px; font-weight: 500;">Cet acompte n'est pas remboursable en cas d'annulation. Cependant, il est possible de déplacer votre rendez-vous si vous nous prévenez au minimum 48 heures à l'avance.</p>
+                </div>
+            </div>
+            
+            <div class="info-box" style="margin-top: 30px;">
+                <h3><i class="fas fa-clock"></i> Horaires d'ouverture</h3>
+                <table class="hours-table">
+                    <tr>
+                        <td>Lundi</td>
+                        <td>Uniquement sur rendez-vous</td>
+                    </tr>
+                    <tr>
+                        <td>Mardi</td>
+                        <td>11h - 19h</td>
+                    </tr>
+                    <tr>
+                        <td>Mercredi</td>
+                        <td>Uniquement sur rendez-vous</td>
+                    </tr>
+                    <tr>
+                        <td>Jeudi</td>
+                        <td>11h00 - 19h</td>
+                    </tr>
+                    <tr>
+                        <td>Vendredi</td>
+                        <td>11h - 19h</td>
+                    </tr>
+                    <tr>
+                        <td>Samedi</td>
+                        <td>11h - 19h</td>
+                    </tr>
+                    <tr>
+                        <td>Dimanche</td>
+                        <td>Fermé</td>
+                    </tr>
+                </table>
+                <p style="margin-top: 20px; font-style: italic;">Il est possible d'avoir un rendez-vous en dehors des horaires d'ouverture sur demande.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact & Rendez-vous</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Notre atelier</h3>
+                    <p>Nous vous accueillons dans notre atelier au Centre Commercial Charras à Courbevoie pour discuter de votre projet et créer ensemble votre tatouage unique.</p>
+                    
+                    <div class="contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> 12 Rue Baudin, 92400 Courbevoie<br>Centre Commercial Charras</p>
+                        <p><i class="fas fa-phone"></i> +33 7 63 70 51 88</p>
+                        <p><i class="fas fa-envelope"></i> info@fleurdepeautattoo.fr</p>
+                    </div>
+                    
+                    <h4 style="margin-top: 30px; margin-bottom: 15px;">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/fleurdepeautattoo" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/fleurdepeautattooatelier" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="whatsapp-form">
+                    <h4>Prendre rendez-vous par WhatsApp</h4>
+                    <p>Remplissez ce formulaire pour envoyer directement votre demande de rendez-vous sur WhatsApp :</p>
+                    
+                    <form id="whatsappForm">
+                        <input type="text" id="name" placeholder="Votre nom" required>
+                        <input type="tel" id="phone" placeholder="Votre téléphone" required>
+                        <select id="projectType" required>
+                            <option value="" disabled selected>Sélectionnez le type de projet</option>
+                            <option value="floral">Floral en couleurs</option>
+                            <option value="fineline">Fine Line</option>
+                            <option value="lettering">Lettering</option>
+                            <option value="couleurs">Tatouage en couleurs</option>
+                            <option value="realisme">Réalisme & Blackwork</option>
+                            <option value="ornamental">Ornemental & Floraux en noir</option>
+                            <option value="coverup">Cover-up</option>
+                            <option value="other">Autre projet</option>
+                        </select>
+                        <textarea id="message" placeholder="Décrivez votre projet (photos de référence, emplacement, taille approximative en cm, idées...)"></textarea>
+                        <button type="submit" class="btn whatsapp-btn"><i class="fab fa-whatsapp"></i> Envoyer sur WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Fleur de Peau Tattoo</div>
+                    <p>Atelier de tatouage artistique à Courbevoie. Carla et Natali, deux artistes brésiliennes, créent avec vous des tatouages uniques qui racontent votre histoire.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#about">Qui sommes-nous</a></li>
+                        <li><a href="#styles">Styles</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#testimonials">Témoignages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#info">Infos pratiques</a></li>
+                        <li><a href="#info">Préparation du projet</a></li>
+                        <li><a href="#info">Acompte & Réservation</a></li>
+                        <li><a href="#info">Horaires</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact rapide</h4>
+                    <ul>
+                        <li><a href="tel:+33763705188"><i class="fas fa-phone"></i> +33 7 63 70 51 88</a></li>
+                        <li><a href="mailto:info@fleurdepeautattoo.fr"><i class="fas fa-envelope"></i> info@fleurdepeautattoo.fr</a></li>
+                        <li><a href="https://wa.me/33763705188" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/fleurdepeautattoo" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 Fleur de Peau Tattoo. Tous droits réservés. | Atelier de tatouage à Courbevoie (92400)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <div class="modal-nav">
+            <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Portfolio filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'translateY(0)';
+                        }, 50);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+        
+        // WhatsApp Form Submission
+        const whatsappForm = document.getElementById('whatsappForm');
+        whatsappForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const projectType = document.getElementById('projectType').value;
+            const message = document.getElementById('message').value;
+            
+            // Format phone number (remove spaces and special characters)
+            const formattedPhone = phone.replace(/\s+/g, '').replace(/[^\d\+]/g, '');
+            
+            // Create WhatsApp message
+            const whatsappMessage = `Bonjour Fleur de Peau Tattoo,%0A%0AJe m'appelle ${name}.%0A%0AJe suis intéressé(e) par un tatouage de type: ${projectType}.%0A%0AMon projet: ${message}%0A%0APouvez-vous me recontacter au ${phone} pour convenir d'un rendez-vous?%0A%0AMerci!`;
+            
+            // Open WhatsApp with pre-filled message
+            window.open(`https://wa.me/33763705188?text=${whatsappMessage}`, '_blank');
+            
+            // Reset form
+            whatsappForm.reset();
+        });
+        
+        // Gallery Modal
+        const modal = document.getElementById('galleryModal');
+        const modalImage = document.getElementById('modalImage');
+        const closeModal = document.getElementById('closeModal');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        
+        let currentImageIndex = 0;
+        const portfolioImages = Array.from(document.querySelectorAll('.portfolio-item img')).map(img => img.src);
+        
+        // Open modal when clicking on portfolio images
+        document.querySelectorAll('.portfolio-item img').forEach((img, index) => {
+            img.addEventListener('click', () => {
+                currentImageIndex = index;
+                modalImage.src = portfolioImages[currentImageIndex];
+                modal.style.display = 'flex';
+            });
+        });
+        
+        // Close modal
+        closeModal.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+        
+        // Close modal when clicking outside the image
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+        
+        // Navigation between images
+        prevBtn.addEventListener('click', () => {
+            currentImageIndex = (currentImageIndex - 1 + portfolioImages.length) % portfolioImages.length;
+            modalImage.src = portfolioImages[currentImageIndex];
+        });
+        
+        nextBtn.addEventListener('click', () => {
+            currentImageIndex = (currentImageIndex + 1) % portfolioImages.length;
+            modalImage.src = portfolioImages[currentImageIndex];
+        });
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (modal.style.display === 'flex') {
+                if (e.key === 'Escape') {
+                    modal.style.display = 'none';
+                } else if (e.key === 'ArrowLeft') {
+                    prevBtn.click();
+                } else if (e.key === 'ArrowRight') {
+                    nextBtn.click();
+                }
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
